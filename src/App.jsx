@@ -86,7 +86,7 @@ function App() {
           <header style={{position:"relative",padding:0,boxShadow:"0 2px 16px rgba(109,170,122,0.12)"}}>
             <div style={{position:"relative",lineHeight:0}}>
               {/* バナー画像 */}
-              <img src="/header-banner-v4.png" alt="絵本のもり"
+              <img src="/header-banner-v5.png" alt="絵本のもり"
                 onClick={handleBackToList}
                 className="header-banner" />
               {/* ボタン群：右上に重ねて表示 */}
